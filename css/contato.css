@@ -1,0 +1,160 @@
+.contato-section {
+  background: #f8f9fb;
+  padding: 100px 0;
+}
+
+.titulo-contato {
+  text-align: center;
+  font-size: 2rem;
+  color: #193653;
+}
+
+.titulo-contato span {
+  border-bottom: 4px solid #1251b4;
+  padding-bottom: 4px;
+}
+
+.subtitulo-contato {
+  text-align: center;
+  max-width: 720px;
+  margin: 12px auto 40px;
+  color: #4d5e72;
+  font-size: 1rem;
+}
+
+/* GRID */
+.contato-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* COLUNA ESQUERDA */
+.contato-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contato-info h3 {
+  margin-bottom: 20px;
+  color: #193653;
+  font-size: 1.2rem;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.info-item .icon {
+  background: #e2e8f0;
+  color: #1251b4;
+  font-size: 1.2rem;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.info-item strong {
+  color: #193653;
+}
+
+.contato-info h4 {
+  margin-top: 30px;
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+  color: #193653;
+}
+
+.contato-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn-contato {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  display: inline-block;
+  border: 2px solid #194678;
+  color: #194678;
+  transition: 0.3s;
+}
+
+.btn-contato:hover {
+  background: #194678;
+  color: white;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  background: #194678;
+  color: white;
+  border: none;
+}
+
+/* FORMULÁRIO */
+.contato-formulario {
+  flex: 1;
+  min-width: 300px;
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+}
+
+.contato-formulario h3 {
+  font-size: 1.2rem;
+  margin-bottom: 24px;
+  color: #193653;
+}
+
+.contato-formulario form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contato-formulario label {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+  color: #193653;
+}
+
+.contato-formulario input,
+.contato-formulario textarea {
+  padding: 12px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e0;
+  background: #f9f9f9;
+  font-size: 1rem;
+}
+
+.contato-formulario button {
+  background: #194678;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+.contato-formulario button:hover {
+  background: #1251b4;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .contato-grid {
+    flex-direction: column;
+  }
+}

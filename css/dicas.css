@@ -1,0 +1,75 @@
+.dicas-section {
+  background: #ffffff;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.titulo-dicas {
+  font-size: 2rem;
+  color: #193653;
+}
+
+.titulo-dicas span {
+  border-bottom: 4px solid #1251b4;
+  padding-bottom: 4px;
+}
+
+.subtitulo-dicas {
+  font-size: 1rem;
+  color: #4d5e72;
+  margin: 12px auto 40px;
+  max-width: 680px;
+}
+
+/* GRID */
+.dicas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* CARD */
+.dica-card {
+  background: #f8f9fb;
+  border-radius: 12px;
+  padding: 28px 20px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+  text-align: left;
+  cursor: default;
+}
+
+.dica-card:hover {
+  background: #194678;
+  color: #fff;
+  transform: translateY(-4px);
+}
+
+.dica-card:hover .emoji {
+  color: #fff;
+}
+
+.dica-card .emoji {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #1251b4;
+}
+
+.dica-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: #193653;
+}
+
+.dica-card p {
+  font-size: 0.95rem;
+  color: #4d5e72;
+  line-height: 1.5;
+}
+
+.dica-card:hover h3,
+.dica-card:hover p {
+  color: #fff;
+}

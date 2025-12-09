@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  background: #f8f9fb;
+  color: #193653;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+a {
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+
+
+
+
+
+
+
+/* Animações base */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.apareceu {
+  opacity: 1;
+  transform: translateY(0);
+}

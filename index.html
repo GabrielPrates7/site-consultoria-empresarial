@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fabiano Barros Prates - Consultoria Financeira</title>
+
+  <!-- Estilos globais -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/sobre.css" />
+  <link rel="stylesheet" href="css/servicos.css" />
+  <link rel="stylesheet" href="css/dicas.css">
+  <link rel="stylesheet" href="css/contato.css">
+  <link rel="stylesheet" href="css/footer.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-flex">
+      <div class="nav-logo">
+        <div class="logo-fbp">FBP</div>
+        <span class="logo-text">Fabiano Barros Prates</span>
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#dicas">Dicas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seções -->
+  <div id="hero-placeholder"></div>
+  <div id="sobre-placeholder"></div>
+  <div id="servicos-placeholder"></div>
+  <div id="dicas-placeholder"></div>
+  <div id="contato-placeholder"></div>
+  <div id="footer-container"></div>
+
+  <!-- Scripts -->
+  <script>
+    // Animação fade-in
+    function aplicarAnimacoes() {
+      const elementos = document.querySelectorAll('.fade-in');
+      const observador = new IntersectionObserver(entradas => {
+        entradas.forEach(entrada => {
+          if (entrada.isIntersecting) {
+            entrada.target.classList.add('apareceu');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      elementos.forEach(el => observador.observe(el));
+    }
+
+    // Carregar HERO
+    fetch('sections/hero.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('hero-placeholder').innerHTML = data;
+        aplicarAnimacoes();
+
+        particlesJS("particles-js", {
+          "particles": {
+            "number": {
+              "value": 40,
+              "density": { "enable": true, "value_area": 800 }
+            },
+            "color": { "value": "#1251b4" },
+            "shape": { "type": "circle" },
+            "opacity": { "value": 0.3, "random": true },
+            "size": { "value": 4, "random": true },
+            "line_linked": {
+              "enable": true,
+              "distance": 150,
+              "color": "#1251b4",
+              "opacity": 0.2,
+              "width": 1
+            },
+            "move": {
+              "enable": true,
+              "speed": 2,
+              "direction": "none",
+              "out_mode": "out"
+            }
+          },
+          "interactivity": {
+            "detect_on": "canvas",
+            "events": {
+              "onhover": { "enable": true, "mode": "repulse" }
+            },
+            "modes": {
+              "repulse": { "distance": 100 }
+            }
+          },
+          "retina_detect": true
+        });
+      });
+
+    // Carregar SOBRE
+    fetch('sections/sobre.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('sobre-placeholder').innerHTML = data;
+        aplicarAnimacoes();
+
+        // Partículas da seção SOBRE
+        particlesJS("particles-sobre", {
+          "particles": {
+            "number": {
+              "value": 30,
+              "density": { "enable": true, "value_area": 800 }
+            },
+            "color": { "value": "#1251b4" },
+            "shape": { "type": "circle" },
+            "opacity": { "value": 0.25, "random": true },
+            "size": { "value": 3, "random": true },
+            "line_linked": {
+              "enable": true,
+              "distance": 140,
+              "color": "#1251b4",
+              "opacity": 0.2,
+              "width": 1
+            },
+            "move": {
+              "enable": true,
+              "speed": 1.8,
+              "direction": "none",
+              "out_mode": "out"
+            }
+          },
+          "interactivity": {
+            "detect_on": "canvas",
+            "events": {
+              "onhover": { "enable": true, "mode": "repulse" }
+            },
+            "modes": {
+              "repulse": { "distance": 100 }
+            }
+          },
+          "retina_detect": true
+        });
+      });
+
+    // Outras seções
+    fetch('sections/servicos.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('servicos-placeholder').innerHTML = data;
+        aplicarAnimacoes();
+      });
+
+    fetch('sections/dicas.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('dicas-placeholder').innerHTML = data;
+        aplicarAnimacoes();
+      });
+
+    fetch('sections/contato.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('contato-placeholder').innerHTML = data;
+        aplicarAnimacoes();
+      });
+
+    fetch('sections/footer.html')
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById('footer-container').innerHTML = data;
+      });
+  </script>
+
+  <!-- Biblioteca de partículas -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

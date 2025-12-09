@@ -1,0 +1,58 @@
+.navbar {
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(10,30,75,0.04);
+  position: fixed;
+  top: 0;
+  z-index: 10;
+}
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+}
+.logo-img {
+  width: 44px;
+  height: 44px;
+  background: #194678;
+  border-radius: 10px;
+  margin-right: 10px;
+  object-fit: cover;
+}
+.logo-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #193653;
+}
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+.nav-links a {
+  color: #193653;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+.nav-links a:hover {
+  color: #1251b4;
+}
+.logo-fbp {
+  background-color: #194678;   /* cor de fundo azul escuro */
+  color: white;                /* texto branco */
+  font-weight: bold;
+  font-size: 0.95rem;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;         /* cantos arredondados */
+  margin-right: 10px;
+  font-family: 'Segoe UI', sans-serif;
+}

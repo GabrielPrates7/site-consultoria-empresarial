@@ -1,0 +1,189 @@
+.hero-section {
+  padding-top: 100px;
+  padding-bottom: 40px;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  background: #f8f9fb;
+}
+.hero-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 64px;
+  flex-wrap: wrap;
+}
+.hero-text {
+  max-width: 530px;
+}
+.hero-text h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1.08;
+  color: #193653;
+  margin-bottom: 18px;
+}
+.hero-underline {
+  width: 56px;
+  height: 4px;
+  background: #1251b4;
+  border-radius: 3px;
+  margin-bottom: 18px;
+}
+.hero-desc {
+  font-size: 1.14rem;
+  color: #34495e;
+  margin-bottom: 32px;
+}
+.hero-desc strong {
+  color: #193653;
+}
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+.btn {
+  padding: 12px 28px;
+  border-radius: 8px;
+  border: 2px solid #e4e7ed;
+  background: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #193653;
+  box-shadow: 0 3px 12px 0 rgba(40,60,130,0.08);
+  transition: all .2s;
+}
+.btn-whatsapp {
+  background: #194678;
+  color: #fff;
+  border: none;
+}
+.btn-whatsapp:hover {
+  background: #14612b;
+}
+.btn-email:hover {
+  background: #f4f8fc;
+}
+.btn-instagram:hover {
+  background: #f8e6fa;
+}
+.hero-stats {
+  display: flex;
+  gap: 60px;
+  margin-top: 22px;
+  border-top: 1px solid #e4e7ed;
+  padding-top: 20px;
+}
+.hero-stats div {
+  text-align: center;
+}
+.hero-stats span {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #193653;
+  display: block;
+}
+.hero-stats small {
+  color: #4d5e72;
+  font-size: 0.98rem;
+}
+.hero-image-container {
+  position: relative;
+  max-width: 400px;
+  flex: 1;
+}
+.hero-image {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 6px 32px 0 rgba(19,54,83,0.09);
+}
+.hero-card {
+  position: absolute;
+  left: 18px;
+  bottom: -35px;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 16px 22px;
+  border-radius: 13px;
+  box-shadow: 0 4px 24px 0 rgba(20,40,90,0.12);
+  gap: 14px;
+  min-width: 220px;
+}
+.fbp-icon {
+  background: #194678;
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.2rem;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-section {
+  padding-top: 100px; /* Ajuste conforme a altura real da navbar */
+}
+
+/* Fundo de partículas */
+#particles-js {
+  position: absolute;
+  width: 100%;
+  height: 100vh;  /* altura da tela inteira */
+  top: 0;
+  left: 0;
+  z-index: 0;
+  background: #f8fbff;  /* mesmo tom do fundo da sua hero */
+}
+
+/* Garante que o conteúdo da hero fique acima do fundo */
+.hero-section {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-wrapper {
+  position: relative;
+  height: 100vh; /* ocupa 100% da altura da tela */
+  overflow: hidden;
+}
+
+/* Garante que o fundo pegue 100% da área da wrapper */
+#particles-js {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: 0;
+  background: #f8fbff;
+}
+
+.hero-section {
+  position: relative;
+  z-index: 1; /* fica acima do fundo */
+  height: 100%; /* ocupa a altura da wrapper */
+  display: flex;
+  align-items: center;
+}
+
+/* Fundo de partículas */
+#particles-js {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  top: 0;
+  left: 0;
+}
+
+/* Garante que o conteúdo fique acima das partículas */
+.hero-section {
+  position: relative;
+  z-index: 1;
+  overflow: hidden; /* importante para cortar partículas fora da seção */
+}
+

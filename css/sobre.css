@@ -1,0 +1,149 @@
+.sobre-section {
+  padding: 100px 0;
+  background-color: #f8f9fb;
+
+  /* NOVO */
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.sobre-flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.sobre-texto {
+  flex: 1;
+  max-width: 600px;
+}
+
+.sobre-texto h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #193653;
+}
+
+.sobre-texto h2 span {
+  border-bottom: 4px solid #1251b4;
+  padding-bottom: 4px;
+  margin-right: 6px;
+}
+
+.sobre-texto p {
+  font-size: 1.05rem;
+  color: #4d5e72;
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+.sobre-texto strong {
+  color: #193653;
+}
+
+/* Itens com ícones */
+.sobre-itens {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.item .icon {
+  font-size: 1.4rem;
+}
+
+.item strong {
+  color: #193653;
+}
+
+.item p {
+  font-size: 0.95rem;
+  margin-top: 4px;
+  color: #4d5e72;
+}
+
+/* Cartão da direita */
+.sobre-card {
+  background: #fff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.08);
+  max-width: 360px;
+  flex: 1;
+  text-align: center;
+}
+
+.circulo-fbp {
+  width: 90px;
+  height: 90px;
+  background: #194678;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.sobre-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+  color: #193653;
+}
+
+.sobre-card .cargo {
+  color: #1251b4;
+  font-weight: 600;
+  font-size: 0.98rem;
+  margin-bottom: 16px;
+}
+
+.sobre-card .frase {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: #4d5e72;
+  margin-bottom: 20px;
+}
+
+.sobre-card hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+.card-dados {
+  display: flex;
+  justify-content: space-around;
+  font-size: 1.1rem;
+}
+
+.card-dados span {
+  font-size: 0.9rem;
+  color: #4d5e72;
+}
+
+/* NOVO: Fundo de partículas da seção Sobre */
+#particles-sobre {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  background: #f8f9fb; /* mesma cor da seção */
+}
